@@ -1,0 +1,55 @@
+{
+  "permissions.tenants": {
+    "permissions.tenants.read": {},
+    "permissions.tenants.create": {},
+    "permissions.tenants.update": {},
+    "permissions.tenants.remove": {},
+    "permissions.tenants.users": {
+      "permissions.tenants.users.read": {},
+      "permissions.tenants.users.create": {},
+      "permissions.tenants.users.update": {},
+      "permissions.tenants.users.remove": {}
+    },
+    "permissions.tenants.appointmentSubjects": {
+      "permissions.tenants.appointmentSubjects.create": {},
+      "permissions.tenants.appointmentSubjects.read": {},
+      "permissions.tenants.appointmentSubjects.update": {},
+      "permissions.tenants.appointmentSubjects.remove": {},
+      "permissions.tenants.appointmentSubjects.appointmentSlots": {
+        "permissions.tenants.appointmentSubjects.appointmentSlots.create": {},
+        "permissions.tenants.appointmentSubjects.appointmentSlots.read": {},
+        "permissions.tenants.appointmentSubjects.appointmentSlots.update": {},
+        "permissions.tenants.appointmentSubjects.appointmentSlots.remove": {}
+      },
+      "permissions.tenants.appointmentSubjects.appointments": {
+        "permissions.tenants.appointmentSubjects.appointments.create": {
+          "permissions.tenants.appointmentSubjects.appointments.create.owned": {}
+        },
+        "permissions.tenants.appointmentSubjects.appointments.read": {
+          "permissions.tenants.appointmentSubjects.appointments.read.owned": {}
+        },
+        "permissions.tenants.appointmentSubjects.appointments.update": {
+          "permissions.tenants.appointmentSubjects.appointments.update.owned": {}
+        },
+        "permissions.tenants.appointmentSubjects.appointments.remove": {
+          "permissions.tenants.appointmentSubjects.appointments.remove.owned": {}
+        }
+      }
+    }
+  },
+  "permissions.auth": {
+    "permissions.auth.users": {
+      "permissions.auth.users.create": {},
+      "permissions.auth.users.read": {},
+      "permissions.auth.users.update": {},
+      "permissions.auth.users.updateStatus": {},
+      "permissions.auth.users.remove": {},
+      "permissions.auth.users.roles": {
+        "permissions.auth.users.roles.create": {},
+        "permissions.auth.users.roles.read": {},
+        "permissions.auth.users.roles.update": {},
+        "permissions.auth.users.roles.remove": {}
+      }
+    }
+  }
+}
